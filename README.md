@@ -5,6 +5,9 @@ Hi, I'm Malin! I am a third-year bachelor student in Applied Computer Technology
 - Teaching assistant in Interaction Design and Prototyping (fall 2026)
 - Teaching assistant in Visualization (spring 2027)
 
+## 💻Featured projects
+- **[Budget explorer](https://github.com/malinthnodset/budget_explorer)** - a fullstack web app for exploring personal spending from CSV files, built with Flask, pandas and Chart.js.
+
 ## 💛Currently
 - Writing my bachelor thesis on best practices for AI-assisted development with Statens vegvesen (the Norwegian Public Roads Administration)
 - Learning Matplotlib
@@ -18,9 +21,6 @@ Hi, I'm Malin! I am a third-year bachelor student in Applied Computer Technology
 
 ## 💛Tech stack
 C# - .NET - Java - Spring Boot - JavaScript - Python - SQL - Figma
-
-## 💻Featured projects
-- **[Budget explorer](https://github.com/malinthnodset/budget_explorer)** - a fullstack web app for exploring personal spending from CSV files, built with Flask, pandas and Chart.js.
 
 ## 📶Contact
 [LinkedIn](https://www.linkedin.com/mthn/)
